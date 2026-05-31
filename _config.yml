@@ -1,0 +1,10 @@
+# GitHub Pages config for the Sojourn legal documents site.
+# Uses GitHub's built-in Cayman theme — minimal, readable, mobile-friendly.
+
+title: Sojourn — Legal
+description: Privacy policy and terms of service for the Sojourn iOS app.
+theme: jekyll-theme-cayman
+
+# Don't let GitHub Pages publish files we don't want public.
+exclude:
+  - README.md
